@@ -1,0 +1,28 @@
+{
+  "people": {
+    "ENG": {
+      "en": "The Engineer",
+      "ar": "المهندس"
+    },
+    "NX": {
+      "en": "Nexus",
+      "ar": "نِكسس"
+    },
+    "COPY": {
+      "en": "Lina • Instance",
+      "ar": "لينا • النسخة"
+    },
+    "LINA": {
+      "en": "Lina • Archive",
+      "ar": "لينا • الأصل"
+    }
+  },
+  "creator": {
+    "en": "Independent prototype",
+    "ar": "نموذج تجريبي مستقل"
+  },
+  "title": {
+    "en": "The Silent Room",
+    "ar": "الغرفة الصامتة"
+  }
+}
